@@ -132,6 +132,38 @@ bun run test
 - Human input can be provided through positional CLI arguments, `--prompt`, stdin, or `--interactive`.
 - `bun run typecheck` and `bun run test` passed for this spike.
 
+Observed runs on the spike machine:
+
+```text
+bun run spike -- --debug "今何時？"
+...
+{
+  "type": "tool_call",
+  "name": "get_current_time",
+  "input": {}
+}
+...
+{
+  "type": "final",
+  "answer": "現在時刻は2026年6月17日 0時40分56秒です"
+}
+```
+
+```text
+bun run spike -- --debug "何からやる？"
+...
+{
+  "type": "tool_call",
+  "name": "get_fixture_tasks",
+  "input": {}
+}
+...
+{
+  "type": "final",
+  "answer": "今日中に「家賃の振込」と「歯医者に電話する」を優先して行うのが良いでしょう。"
+}
+```
+
 ### What Was Not Verified
 
 - Real Google Calendar, Google Tasks, Obsidian, Toggl, or RAG integrations.
@@ -250,6 +282,38 @@ bun run test
   - 「何からやる？」では `get_fixture_tasks` を呼んだ
 - 人間の入力を CLI 引数、`--prompt`、stdin、`--interactive` から渡せた
 - `bun run typecheck` と `bun run test` が通った
+
+実機での `--debug` 出力の例。
+
+```text
+bun run spike -- --debug "今何時？"
+...
+{
+  "type": "tool_call",
+  "name": "get_current_time",
+  "input": {}
+}
+...
+{
+  "type": "final",
+  "answer": "現在時刻は2026年6月17日 0時40分56秒です"
+}
+```
+
+```text
+bun run spike -- --debug "何からやる？"
+...
+{
+  "type": "tool_call",
+  "name": "get_fixture_tasks",
+  "input": {}
+}
+...
+{
+  "type": "final",
+  "answer": "今日中に「家賃の振込」と「歯医者に電話する」を優先して行うのが良いでしょう。"
+}
+```
 
 ### まだ確認していないこと
 
