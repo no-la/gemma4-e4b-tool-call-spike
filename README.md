@@ -132,37 +132,8 @@ bun run test
 - Human input can be provided through positional CLI arguments, `--prompt`, stdin, or `--interactive`.
 - `bun run typecheck` and `bun run test` passed for this spike.
 
-Observed runs on the spike machine:
 
-```text
-bun run spike -- --debug "今何時？"
-...
-{
-  "type": "tool_call",
-  "name": "get_current_time",
-  "input": {}
-}
-...
-{
-  "type": "final",
-  "answer": "現在時刻は2026年6月17日 0時40分56秒です"
-}
-```
-
-```text
-bun run spike -- --debug "何からやる？"
-...
-{
-  "type": "tool_call",
-  "name": "get_fixture_tasks",
-  "input": {}
-}
-...
-{
-  "type": "final",
-  "answer": "今日中に「家賃の振込」と「歯医者に電話する」を優先して行うのが良いでしょう。"
-}
-```
+Concrete debug output examples are shown in the Japanese section below.
 
 ### What Was Not Verified
 
