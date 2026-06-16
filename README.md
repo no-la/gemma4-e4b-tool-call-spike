@@ -11,7 +11,6 @@ This tag preserves a successful spike for a minimal local agent loop using Gemma
   - [Tools](#tools)
   - [How to Run](#how-to-run)
   - [What Was Verified](#what-was-verified)
-  - [What Was Not Verified](#what-was-not-verified)
 - [日本語](#日本語)
   - [目的](#目的)
   - [構成](#構成)
@@ -19,7 +18,6 @@ This tag preserves a successful spike for a minimal local agent loop using Gemma
   - [ツール](#ツール)
   - [実行方法](#実行方法)
   - [確認できたこと](#確認できたこと)
-  - [まだ確認していないこと](#まだ確認していないこと)
 
 ## English
 
@@ -135,13 +133,6 @@ bun run test
 
 Concrete debug output examples are shown in the Japanese section below.
 
-### What Was Not Verified
-
-- Real Google Calendar, Google Tasks, Obsidian, Toggl, or RAG integrations.
-- Final `/now` answer quality against real personal context.
-- Discord integration.
-- Write tools or confirmation flows.
-- Native function calling.
 
 ## 日本語
 
@@ -286,10 +277,3 @@ bun run spike -- --debug "何からやる？"
 }
 ```
 
-### まだ確認していないこと
-
-- Google Calendar、Google Tasks、Obsidian、Toggl、RAG の実連携
-- 実際の個人文脈を使った `/now` の回答品質
-- Discord 連携
-- write tool や confirmation flow
-- native function calling
